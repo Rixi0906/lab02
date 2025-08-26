@@ -1,0 +1,58 @@
+<div class="container mt-5">
+  <div class="row align-items-center">
+    <div class="col-md-8 text-center text-md-start">
+      <h1 class="display-4 fw-bold">Ricardo David Anzola Pacheco</h1>
+      <h4 class="text-muted">Estudiante de 3º Año de Ingeniería Civil en Ciencias de la Computación 💻📕</h4>
+      <p>
+        Link a mi GitHub: <a href="https://github.com/Rixi0906" target="_blank" class="btn btn-sm btn-dark">➡ Aquí ⬅</a>
+      </p>
+    </div>
+
+    <div class="col-md-4 text-center">
+      <%= image_tag "foto_final.jpg", alt: "Foto de Ricardo", class: "rounded-circle border border-dark img-fluid", style: "max-width: 200px;" %>
+    </div>
+  </div>
+
+  <hr class="my-4">
+
+  <h2 class="text-center mb-3">¿Quién soy? 🧑🏻</h2>
+  <p class="lead">
+    Hola, soy Ricardo, nací en Venezuela y me mudé a Chile a mis 14 años de edad. 
+    Desde siempre me gustó jugar videojuegos y básquetbol. 
+    Me gradué en el Liceo Bicentenario María Luisa Bombal y estudié un año de College en la 
+    Universidad Católica para estudiar Medicina, cuando al final me di cuenta de que no era lo mío. 
+    Fue entonces cuando decidí estudiar Ingeniería Civil en Ciencias de la Computación en la Universidad de los Andes, 
+    pues desde siempre sentí un profundo interés en la computación, la programación y la inteligencia artificial.
+  </p>
+
+  <h2 class="text-center mt-5 mb-3">Mis habilidades 🦾🧠</h2>
+  <p>A lo largo de estos 3 años he podido desarrollar distintas habilidades:</p>
+
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered">
+      <thead class="table-dark">
+        <tr>
+          <th>Habilidad</th>
+          <th>Nivel</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Python</td><td>Avanzado</td></tr>
+        <tr><td>JavaScript</td><td>Avanzado</td></tr>
+        <tr><td>HTML/CSS</td><td>Intermedio</td></tr>
+        <tr><td>Git</td><td>Básico</td></tr>
+        <tr><td>SQL</td><td>Avanzado</td></tr>
+        <tr><td>Inglés</td><td>Avanzado</td></tr>
+        <tr><td>Español</td><td>Nativo</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="text-center mt-5 mb-3">Mensaje personalizado ⏬</h2>
+  <p id="mensaje" class="text-center fs-4 text-primary">Aquí aparecerá tu mensaje personalizado.</p>
+
+  <div class="d-flex justify-content-center gap-2 flex-wrap">
+    <input type="text" id="respuesta" class="form-control w-50" placeholder="Ingresa un mensaje">
+    <button id="boton" class="btn btn-primary">Cambiar mensaje</button>
+  </div>
+</div>

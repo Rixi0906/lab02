@@ -1,0 +1,6 @@
+@import "bootstrap";
+
+
+.bg-pink {
+  background-color: rgb(255, 172, 241) !important;
+}
